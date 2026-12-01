@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a140e">
+<title>雅尔塔现场 · 完整版</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <div id="hud">
+    <div id="loc">雅尔塔现场</div>
+    <div id="clock" class="date"></div>
+    <button class="hbtn" id="sndBtn" title="声音">♪</button>
+    <button class="hbtn" id="mapBtn" title="章节">章节</button>
+  </div>
+  <div id="viewport"><div id="stage"></div></div>
+  <div id="objLine"></div>
+  <div id="bar"></div>
+
+  <div class="ov" id="lecture"><div class="ovhead"><h2 id="lecTitle">世界通史讲义</h2><button class="x" data-close="lecture">合上</button></div><div class="ovbody" id="lecBody"></div><div id="lecTools"></div></div>
+  <div class="ov" id="board"><div class="ovhead"><h2>线索板 · 为什么这样写</h2><button class="x" data-close="board">离开</button></div><div class="ovbody" id="boardBody"></div></div>
+  <div class="ov paper" id="inv"><div class="ovhead"><h2 id="invTitle">卷宗</h2><button class="x" data-close="inv">收起</button></div><div class="ovbody" id="invBody"></div></div>
+  <div class="ov paper" id="nb"><div class="ovhead"><h2>魏安德的笔记本 · 证据链</h2><button class="x" data-close="nb">合上</button></div><div class="ovbody" id="nbBody"></div></div>
+
+  <div id="dlg"><div class="box" id="dlgBox"><div class="por" id="por"></div><div style="flex:1;min-width:0"><div class="who" id="who"></div><div class="txt" id="txt"></div></div><span class="more" id="more">▼</span></div><div class="choices" id="choices"></div></div>
+</div>
+<div id="mini"><div class="ovhead"><h2 id="miniTitle"></h2><button class="x" id="miniClose">稍后再做</button></div><div id="miniBody"></div></div>
+<div id="infer"><div class="card" id="inferCard"></div></div>
+<div id="chapEnd"><div class="card" id="chapCard"></div></div>
+<div id="journey"><div class="wrap" id="jWrap"></div></div>
+<div class="toast" id="toast"></div>
+<div id="intro" style="display:none"><span class="cap">AI生成示意画面</span><button class="skip" id="skipBtn">跳过 ▸</button></div>
+<div id="title">
+  <div class="pre">一款历史推理游戏 · 2026年山东卷第18题</div>
+  <h1>雅尔塔现场</h1>
+  <div class="credit">制作者：焱老师</div>
+  <div class="seal">亲眼<br>所见</div>
+  <div class="sub">1945年，你亲眼看见了。<br>1955年，书里没有写。</div>
+  <div class="row" id="titleBtns"></div>
+  <div class="fine">人物（魏安德、克莱恩、尼娜、米沙、多萝西、格雷太太、老周、小林、陈老师）均为虚构；真实人物只以背影出现，台词均为标注出处的史料意译。讲义原文与提示依据2026年山东卷第18题及《现代教育》2026·08官方解析。</div>
+</div>
+<div id="ending"><div class="wrap" id="endWrap"></div></div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="minis.js"></script>
+<script src="act5.js"></script>
+<script>Y.boot();</script>
+</body>
+</html>
